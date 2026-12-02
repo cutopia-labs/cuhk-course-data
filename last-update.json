@@ -2,7 +2,7 @@
   "courses": 9639,
   "offeredCourses": {
     "2026-27 Term 1": 3034,
-    "2026-27 Term 2": 3258,
+    "2026-27 Term 2": 3261,
     "2026-27 Term 3": 165,
     "2026-27 Term 4": 22,
     "2026-27 Summer Session": 146,
@@ -21,7 +21,7 @@
   },
   "sections": {
     "2026-27 Term 1": 8921,
-    "2026-27 Term 2": 8936,
+    "2026-27 Term 2": 8939,
     "2026-27 Term 3": 226,
     "2026-27 Term 4": 32,
     "2026-27 Summer Session": 195,
@@ -39,17 +39,17 @@
     "2022-23 Term 2": 3
   },
   "venueQuality": {
-    "meetings": 9879,
-    "namedLocation": 5607,
-    "toBeAnnounced": 636,
-    "noRoomRequired": 3636,
+    "meetings": 9882,
+    "namedLocation": 5606,
+    "toBeAnnounced": 638,
+    "noRoomRequired": 3638,
     "multiLocationSections": 622
   },
   "subjectsChecked": 270,
-  "version": "68f28f4da4adae1f25d66638d14f76328f55aec78b015748b5982f51e46dada8",
-  "checkedAt": "2026-12-01T10:07:42.725Z",
+  "version": "16109ec31bcaec7a173966316b9bdfccfaa3e73d30a504e092a962d90498e5eb",
+  "checkedAt": "2026-12-02T16:53:50.372Z",
   "changed": true,
-  "runId": "46616479191",
+  "runId": "46923989770",
   "currentTerm": "2026-27 Term 2",
   "availableTerms": [
     "2026-27 Term 2",
